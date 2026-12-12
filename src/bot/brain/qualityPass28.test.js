@@ -10,7 +10,7 @@
 import os from 'node:os'
 import path from 'node:path'
 import { describe, it, expect, vi, afterEach } from 'vitest'
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { createHandOverLedger, createSessionEventLog } from './sessionEvents.js'
 import { createConvoMemory } from './convoMemory.js'
 import { resolveAdapterCaps } from './adapterDefaults.js'

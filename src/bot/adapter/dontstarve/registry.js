@@ -5,7 +5,7 @@
 // LLM never writes coordinates it did not see: `#N` handles come from the
 // snapshot, names resolve against the latest observation here.
 
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { createRegistry } from '../../registry.js'
 import { normalizeName } from './protocol.js'
 

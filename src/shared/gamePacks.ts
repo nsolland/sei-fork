@@ -24,7 +24,7 @@
  *
  * Pure: no Node, no Electron. src/main/games/packs.ts does the I/O.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 
 import type { GameId } from './gameIpc';
 export type { GameId } from './gameIpc';

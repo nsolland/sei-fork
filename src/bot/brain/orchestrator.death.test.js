@@ -15,7 +15,7 @@
 import os from 'node:os'
 import path from 'node:path'
 import { describe, it, expect, vi } from 'vitest'
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { createOrchestrator } from './orchestrator.js'
 import { eventAddendum } from '../adapter/minecraft/prompts.js'
 

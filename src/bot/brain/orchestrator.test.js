@@ -13,7 +13,7 @@ import os from 'node:os'
 import path from 'node:path'
 import fs from 'node:fs/promises'
 import { describe, it, expect, vi, afterEach, beforeEach } from 'vitest'
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { NUDGES, GREETING_HINT, memoryGameScope, chatContinuityGameScope, PERSONALITY_TOOL_DESCRIPTIONS } from './prompts.js'
 import {
   createOrchestrator,

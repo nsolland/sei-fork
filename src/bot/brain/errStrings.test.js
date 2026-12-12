@@ -4,7 +4,7 @@
 // fallback for ordinary errors.
 
 import { describe, it, expect } from 'vitest'
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { errLine } from './errStrings.js'
 
 describe('errLine', () => {

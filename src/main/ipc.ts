@@ -8,7 +8,7 @@
  *   - PATTERNS §"Zod validation at every external boundary"
  */
 import { ipcMain, BrowserWindow, app } from 'electron';
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import {
   IpcChannel,
   CHAT_TEXT_MAX,

@@ -7,7 +7,7 @@
  * launch IPC between the renderer and src/main/games/stardew. The bot's
  * adapter (plain JS) reads the same wire shapes by hand; keep the two in step.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import type { StardewAppearance } from './stardewAppearance';
 
 /* ── Mod defaults ─────────────────────────────────────────────────────── */

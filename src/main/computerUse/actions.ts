@@ -12,7 +12,7 @@
  * into the frame, and the frame is exactly the shared window or display, so
  * nothing the model writes can land outside what the player shared.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import type { LlmToolDef } from '../llm/types';
 import { imageToGlobal } from './geometry';
 import { parseCombo, normalizeKey, type HelperModifier } from './keys';

@@ -11,7 +11,7 @@
  * renderer), caches the latest per character, and pushes it over
  * mcdash:snapshot. Contract: src/shared/mcDashboardIpc.ts.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import type { McDashboardSnapshot } from '../../shared/mcDashboardIpc';
 import { MC_DASH_MAP_SIZE } from '../../shared/mcDashboardIpc';
 

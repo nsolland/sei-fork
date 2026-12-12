@@ -18,7 +18,7 @@
 import { mkdir, readFile, rename, rm, unlink, writeFile } from 'node:fs/promises';
 import path from 'node:path';
 import crypto from 'node:crypto';
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { paths } from '../paths';
 import { CHAT_MODEL } from '../chat/sdk';
 import { buildLlmProvider } from '../llm';

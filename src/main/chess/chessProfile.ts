@@ -7,7 +7,7 @@
  * stored shape is the source of truth; the CCE engine derives every skill
  * parameter from elo unless overridden here.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { getCharacter, patchCharacter } from '../characterStore';
 import { CHAT_TIMEOUT_MS } from '../chat/sdk';
 import { buildLlmProvider } from '../llm';

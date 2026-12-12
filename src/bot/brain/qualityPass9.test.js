@@ -8,7 +8,7 @@
 import os from 'node:os'
 import path from 'node:path'
 import { describe, it, expect, vi } from 'vitest'
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { EVENT_GUIDANCE } from './promptLibrary.js'
 import { createInflightTracker, idleLineForSnapshot } from './inflight.js'
 import { createOrchestrator, _setTickIntervalForTests, isBareStopLine } from './orchestrator.js'
