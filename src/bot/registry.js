@@ -1,4 +1,4 @@
-import { z } from 'zod'
+import { z } from 'zod/v3'
 
 /**
  * A closed action registry. Only explicitly registered actions can be executed.

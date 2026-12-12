@@ -20,7 +20,7 @@
  * No chat text, names, coordinates or persona ever reach this module. The
  * analytics opt-out is enforced by capture() itself.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { DEFAULT_MODELS } from '../shared/llmCatalog';
 
 export const MC_SESSION_ACTIONS_EVENT = 'mc_session_actions';

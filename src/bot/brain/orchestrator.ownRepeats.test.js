@@ -8,7 +8,7 @@
 import os from 'node:os'
 import path from 'node:path'
 import { describe, it, expect, vi, afterEach } from 'vitest'
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { createOrchestrator, _setTickIntervalForTests } from './orchestrator.js'
 
 function makeProvider(script) {

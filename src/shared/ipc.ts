@@ -15,7 +15,7 @@
  */
 
 import type { FaceCue, FacepackDevInfo, FacepackManifest } from './facepack';
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import type {
   Character,
   PortraitVersion,

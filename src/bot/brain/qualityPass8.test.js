@@ -8,7 +8,7 @@
 import os from 'node:os'
 import path from 'node:path'
 import { describe, it, expect, vi } from 'vitest'
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { NUDGES, ACTION_DESCRIPTIONS, PERSONALITY_TOOL_DESCRIPTIONS as TOOL, MEMORY_GOAL_TAIL } from './promptLibrary.js'
 import { createOrchestrator, _setTickIntervalForTests } from './orchestrator.js'
 

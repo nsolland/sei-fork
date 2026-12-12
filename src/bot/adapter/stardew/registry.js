@@ -4,7 +4,7 @@
 // string; failures say why). Names mirror native/stardew-mod/SeiCompanion/
 // Actions/Verbs.cs exactly.
 
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { createRegistry } from '../../registry.js'
 import { ACTION_DESCRIPTIONS } from './prompts.js'
 import { modHasChores, CHORES_VERBS } from './modVersion.js'

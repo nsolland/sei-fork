@@ -9,7 +9,7 @@
  * will not hand the grant to the running process.
  */
 import { app, ipcMain, shell, systemPreferences } from 'electron';
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import { IpcChannel } from '../../shared/ipc';
 import type { OsPermissionKind, OsPermissionStatus, PermissionResume } from '../../shared/permissionsIpc';
 import { paths } from '../paths';

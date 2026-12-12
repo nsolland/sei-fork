@@ -14,7 +14,7 @@
  * offer, the dst-listen port message). The bot side is plain JS and mirrors
  * these shapes in src/bot/adapter/dontstarve/protocol.js.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 
 /**
  * Discovery ports (260909): main binds the FIRST FREE one of these and the

@@ -11,7 +11,7 @@ import fs from 'node:fs/promises'
 import os from 'node:os'
 import path from 'node:path'
 import { describe, it, expect, vi, afterEach } from 'vitest'
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { renderHeartbeat, PLAYER_TASKS_HELD_HEAD, PLAYER_TASKS_HEAD } from './promptLibrary.js'
 import { createOrchestrator, composeSeedBlocks, _setTickIntervalForTests } from './orchestrator.js'
 

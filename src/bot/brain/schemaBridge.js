@@ -4,7 +4,7 @@ import { zodToJsonSchema } from 'zod-to-json-schema'
 /**
  * Convert every action in `registry` into the Anthropic `tools` shape:
  *   { name, description, input_schema: <JSON Schema> }
- * @param {{list:()=>string[], schema:(n:string)=>import('zod').ZodObject<any>}} registry
+ * @param {{list:()=>string[], schema:(n:string)=>import('zod/v3').ZodObject<any>}} registry
  * @param {Record<string,string>} descriptions  // { actionName: human description }
  */
 export function buildAnthropicTools(registry, descriptions = {}) {

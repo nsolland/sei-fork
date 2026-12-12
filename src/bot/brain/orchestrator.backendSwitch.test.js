@@ -10,7 +10,7 @@
 // nothing is dispatched) against a mock adapter.
 
 import { describe, it, expect, vi } from 'vitest'
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import { createOrchestrator } from './orchestrator.js'
 import { ConfigSchema } from '../config.js'
 import { applyLlmInit } from '../llmInit.js'

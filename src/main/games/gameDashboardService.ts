@@ -10,7 +10,7 @@
  * keys, so a game that ships extra fields must declare them: the generic
  * schema is `.passthrough()` for exactly that reason, bounded by a size cap.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 import type { GameDashboardSnapshot, GenericGameDashboardSnapshot } from '../../shared/gameIpc';
 import {
   publishMcDashboardSnapshot,

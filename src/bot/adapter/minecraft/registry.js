@@ -5,7 +5,7 @@
 // are mineflayer-specific — keeping them in the adapter layer ensures the
 // brain stays game-agnostic.
 
-import { z } from 'zod'
+import { z } from 'zod/v3'
 import mcDataLib from 'minecraft-data'
 import { Vec3 } from 'vec3'
 import { createRegistry } from '../../registry.js'

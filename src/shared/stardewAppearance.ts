@@ -24,7 +24,7 @@
  * The mod clamps against the GAME's ranges, not these curated subsets, so a
  * legend can grow without a mod rebuild.
  */
-import { z } from 'zod';
+import { z } from 'zod/v3';
 
 export interface LegendRow {
   id: number;
